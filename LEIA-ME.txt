@@ -1,0 +1,33 @@
+MEU COFRINHO 4.0
+
+O QUE É
+Aplicativo de finanças pessoais que funciona sem internet e guarda os dados só no seu aparelho.
+
+COMO COLOCAR NO CELULAR (ANDROID, GRÁTIS)
+1. Extraia o zip pelo app Arquivos (toque no zip > Extrair).
+2. No Chrome, entre em github.com, crie uma conta e toque em New repository.
+   Nome: meu-cofrinho. Marque Public e crie.
+3. Toque em "uploading an existing file", envie TODOS os arquivos e pastas extraídos
+   (incluindo a pasta fonts) e toque em Commit changes.
+4. Vá em Settings > Pages, escolha Branch: main, pasta: / (root) e toque em Save.
+5. Em cerca de 1 minuto abra https://SEU-USUARIO.github.io/meu-cofrinho/ no Chrome.
+6. Menu (3 pontos) > Instalar app. O ícone aparece na tela inicial.
+O repositório mostra só o código do app. Os seus lançamentos nunca saem do celular.
+
+SEUS DADOS ANTIGOS
+- Se você já usou uma versão anterior NESTE MESMO endereço, os dados são trazidos sozinhos na primeira abertura.
+- Se usou em outro endereço ou aparelho: na versão antiga gere o backup, e aqui vá em Mais > Restaurar backup.
+  O app lê backups de todas as versões anteriores (original, 2 e 3.1) e mostra um resumo antes de trocar os dados.
+
+BACKUP (FAÇA DE VEZ EM QUANDO)
+Mais > Baixar backup salva um arquivo .json. O arquivo não tem senha: guarde em lugar seguro.
+O app avisa quando faz mais de 30 dias sem backup. Para restaurar, escolha o arquivo em Mais > Restaurar backup.
+Antes de qualquer restauração o app guarda uma cópia dos dados atuais e oferece Desfazer.
+
+ATUALIZAR O APP
+Quando houver versão nova, troque os arquivos no GitHub (Add file > Upload files, mesmos nomes).
+Ao abrir o app, aparece o aviso "Há uma versão nova" com o botão Atualizar. Nada de número de versão para mexer.
+
+ARQUIVOS
+index.html, styles.css, data.js, app.js, sw.js, manifest.webmanifest, icon-*.png e a pasta fonts. Mantenha todos juntos.
+Fontes: Bricolage Grotesque e DM Sans (licença SIL Open Font License).
